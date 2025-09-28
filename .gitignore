@@ -1,0 +1,16 @@
+# Build output
+dist/
+build/
+# OS and IDE files
+.vscode/
+.idea/
+# Misc
+*.bak
+.env
+node_modules/
+*.log
+logs/
+*.tmp
+*.swp
+*.DS_Store
+Thumbs.db
